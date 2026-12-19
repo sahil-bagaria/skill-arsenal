@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "a3bc7ef01d78d38871ce38a06f0d6a465d2b0a0d"
+        "sha": "1d57447f55bf016806d88597af797c7de738d095"
       },
       "strict": false,
       "skills": [
@@ -97,7 +97,7 @@
         "source": "git-subdir",
         "url": "nextlevelbuilder/ui-ux-pro-max-skill",
         "path": ".claude/skills",
-        "sha": "8e8e3f93225267bf1e3fc11809c111a8e289f943"
+        "sha": "04665d8cfaaa4d2ea8e87f759de2cd3a95b3d05f"
       },
       "strict": false,
       "skills": [
@@ -161,7 +161,7 @@
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
         "path": "plugin/skills",
-        "sha": "a6763b7aa35fe9b75a2d0f86d409ff1cb826d294"
+        "sha": "4b17008fd616009591e220abbc598bd3938ca4e0"
       },
       "strict": false,
       "skills": [
@@ -250,7 +250,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "d38ce269ef7c27256d5fc6d6c4ab789b37da1ca6"
+        "sha": "f286c47f468cd60cab31b23408288b0b0a3fa9c6"
       },
       "strict": false,
       "skills": [
@@ -337,7 +337,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "0191c153aaab6cdffe7fed16f733fa6826879488"
+        "sha": "2f7e58334859a5874d623cbc0a520761c40d85ad"
       },
       "strict": false,
       "skills": [
