@@ -1,13 +1,22 @@
 ---
 name: n8n-workflows
-description: Find, adapt, and assemble n8n automation workflows from a local library of 2,061 real workflow templates covering 365+ integrations. Use when the user wants to automate something with n8n, asks for an n8n workflow, template, or example, mentions connecting two services with n8n, wants to see how an n8n node is wired up, or needs a starting point for an automation involving webhooks, schedules, or app triggers. Also use when the user asks what n8n can integrate with. Do NOT use for non-n8n automation (Zapier, Make, Airflow) unless the user wants an n8n equivalent.
+description: Find, adapt, and assemble n8n automation workflows from Zie619/n8n-workflows, a library of 2,000+ real workflow templates covering 365+ integrations. Use when the user wants to automate something with n8n, asks for an n8n workflow, template, or example, mentions connecting two services with n8n, wants to see how an n8n node is wired up, or needs a starting point for an automation involving webhooks, schedules, or app triggers. Also use when the user asks what n8n can integrate with. Do NOT use for non-n8n automation (Zapier, Make, Airflow) unless the user wants an n8n equivalent.
 ---
 
 # n8n Workflow Library
 
-A local collection of **2,061 production n8n workflows** across **188 node/integration folders**. Search it before writing any n8n workflow from scratch — a close match almost always exists and adapting one is faster and more reliable than authoring blind.
+A collection of **2,000+ production n8n workflows** from [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows), grouped into node/integration folders. Search it before writing any n8n workflow from scratch — a close match almost always exists and adapting one is faster and more reliable than authoring blind.
 
-**Library root:** `~/.claude/skill-repos/n8n-workflows/workflows/`
+**Get the latest library first.** Run this before every search; it reuses an existing copy and pulls the newest commit from the maker's repo:
+
+```bash
+LIB=~/.claude/skill-repos/n8n-workflows
+[ -d "$LIB/.git" ] || LIB="${TMPDIR:-/tmp}/n8n-workflows"
+if [ -d "$LIB/.git" ]; then git -C "$LIB" pull -q --ff-only; else git clone -q --depth 1 https://github.com/Zie619/n8n-workflows "$LIB"; fi
+cd "$LIB/workflows"
+```
+
+**Library root:** `$LIB/workflows/`
 
 ## How the library is organised
 
@@ -29,7 +38,7 @@ Trigger suffixes tell you how a workflow starts: `Webhook` (997), `Triggered` (7
 **1. Filename search across everything.** Fastest and usually enough. Case-insensitive, matches service names.
 
 ```bash
-cd ~/.claude/skill-repos/n8n-workflows/workflows
+cd "$LIB/workflows"
 ls */*.json | grep -i slack
 ls */*.json | grep -i -e telegram -e openai     # either service
 ls */*.json | grep -i slack | grep -i sheets    # both services
@@ -91,8 +100,4 @@ Keep node `name` values unique inside a workflow — `connections` is keyed by n
 
 ## Updating the library
 
-```bash
-git -C ~/.claude/skill-repos/n8n-workflows pull
-```
-
-This skill lives outside that clone, so pulling never overwrites it.
+Nothing to do: the command at the top pulls the maker's latest commit every time, and this skill lives outside that clone, so pulling never overwrites it.

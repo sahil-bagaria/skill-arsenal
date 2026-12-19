@@ -1,6 +1,6 @@
 {
   "name": "skill-arsenal",
-  "description": "Sahil's Skill Arsenal: 15 skill packs installed straight from their original makers' GitHub repos, so every update flows through.",
+  "description": "Sahil's Skill Arsenal: 11 skill packs installed straight from their original makers' GitHub repos, so every update flows through.",
   "owner": {
     "name": "Sahil Bagaria"
   },
@@ -10,7 +10,8 @@
       "description": "Garry Tan's gstack: plan, build, review, ship and deploy as an AI engineering team.",
       "source": {
         "source": "github",
-        "repo": "garrytan/gstack"
+        "repo": "garrytan/gstack",
+        "sha": "919b0d549f12725ac7c5fcc0931e1345308a1f46"
       },
       "strict": false,
       "skills": [
@@ -19,22 +20,25 @@
         "./benchmark",
         "./benchmark-models",
         "./browse",
+        "./build-check",
         "./canary",
         "./captain",
         "./careful",
+        "./ci-audit",
         "./codex",
-        "./connect-chrome",
+        "./complexity-killer",
         "./context-restore",
         "./context-save",
-        "./cso",
         "./design-consultation",
         "./design-html",
         "./design-motion",
         "./design-review",
         "./design-shotgun",
+        "./design-taste",
         "./deslop-shared-libs",
         "./devex-review",
         "./diagram",
+        "./digital-twin",
         "./document-generate",
         "./document-release",
         "./eval-plan",
@@ -51,6 +55,7 @@
         "./landing-report",
         "./learn",
         "./make-pdf",
+        "./merge-queue",
         "./modernize",
         "./office-hours",
         "./open-gstack-browser",
@@ -60,6 +65,7 @@
         "./plan-devex-review",
         "./plan-eng-review",
         "./plan-tune",
+        "./port",
         "./qa",
         "./qa-only",
         "./retro",
@@ -76,7 +82,6 @@
         "./test-audit",
         "./ubicloud",
         "./unfreeze",
-        "./verify",
         "./write-skill"
       ],
       "homepage": "https://github.com/garrytan/gstack",
@@ -91,7 +96,8 @@
       "source": {
         "source": "git-subdir",
         "url": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "path": ".claude/skills"
+        "path": ".claude/skills",
+        "sha": "c5ba382c024c4ed3a2d1afe72a7a3496067263f8"
       },
       "strict": false,
       "skills": [
@@ -114,7 +120,8 @@
       "description": "Day trading: 11 skills from scanner to broker, paper by default.",
       "source": {
         "source": "github",
-        "repo": "Jakeschincariol/day-trader-skill"
+        "repo": "Jakeschincariol/day-trader-skill",
+        "sha": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd"
       },
       "homepage": "https://github.com/Jakeschincariol/day-trader-skill",
       "license": "MIT",
@@ -128,7 +135,8 @@
       "source": {
         "source": "git-subdir",
         "url": "DietrichGebert/ponytail",
-        "path": "skills"
+        "path": "skills",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
       },
       "strict": false,
       "skills": [
@@ -137,7 +145,8 @@
         "./ponytail-debt",
         "./ponytail-gain",
         "./ponytail-help",
-        "./ponytail-review"
+        "./ponytail-review",
+        "./ponytail-task-to-pr"
       ],
       "homepage": "https://github.com/DietrichGebert/ponytail",
       "license": "MIT",
@@ -151,10 +160,12 @@
       "source": {
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
-        "path": "plugin/skills"
+        "path": "plugin/skills",
+        "sha": "485dbf63eb77f73b29a8ba2e43a87ca2f6624bb8"
       },
       "strict": false,
       "skills": [
+        "./2026",
         "./agent-cost-report",
         "./babysit",
         "./backup-setup",
@@ -163,8 +174,10 @@
         "./ccs-align",
         "./childhood",
         "./cloud-sync",
+        "./codex-setup",
         "./design-is",
         "./do",
+        "./gbrain",
         "./handoff",
         "./how-it-works",
         "./knowledge-agent",
@@ -178,6 +191,7 @@
         "./release",
         "./request-progress",
         "./screenpipe",
+        "./set-mode",
         "./smart-explore",
         "./standup",
         "./timeline-report",
@@ -197,7 +211,8 @@
       "description": "prompt-master: production-ready prompts for any AI tool.",
       "source": {
         "source": "github",
-        "repo": "nidhinjs/prompt-master"
+        "repo": "nidhinjs/prompt-master",
+        "sha": "b9f82f6173b93bc6a2663c131262aa49150ca045"
       },
       "strict": false,
       "skills": [
@@ -215,7 +230,8 @@
       "source": {
         "source": "git-subdir",
         "url": "Panniantong/Agent-Reach",
-        "path": "agent_reach/skill"
+        "path": "agent_reach/skill",
+        "sha": "3bf3f00078d32d023b3ee150906e7cd006312e8a"
       },
       "strict": false,
       "skills": [
@@ -232,8 +248,9 @@
       "description": "OmniRoute: LLM gateway CLI and REST API skills.",
       "source": {
         "source": "git-subdir",
-        "url": "diegosouzapw/OmniRoute",
-        "path": "skills"
+        "url": "cheaper-inference/OmniRoute",
+        "path": "skills",
+        "sha": "41ed20f229a7149e5456c67f0c8296ce6bc4acbb"
       },
       "strict": false,
       "skills": [
@@ -284,141 +301,10 @@
         "./omni-webhooks",
         "./ponytail"
       ],
-      "homepage": "https://github.com/diegosouzapw/OmniRoute",
+      "homepage": "https://github.com/cheaper-inference/OmniRoute",
       "license": "MIT",
       "author": {
         "name": "diegosouzapw"
-      }
-    },
-    {
-      "name": "arsenal-data-science",
-      "description": "Data, ML & science: statistics, dataframes, machine learning and visualisation (K-Dense scientific skills).",
-      "source": {
-        "source": "git-subdir",
-        "url": "K-Dense-AI/scientific-agent-skills",
-        "path": "skills"
-      },
-      "strict": false,
-      "skills": [
-        "./aeon",
-        "./dask",
-        "./exploratory-data-analysis",
-        "./get-available-resources",
-        "./markdown-mermaid-writing",
-        "./matlab",
-        "./matplotlib",
-        "./modal",
-        "./networkx",
-        "./optimize-for-gpu",
-        "./polars",
-        "./pymc",
-        "./pymoo",
-        "./pytorch-lightning",
-        "./scikit-learn",
-        "./scikit-survival",
-        "./seaborn",
-        "./shap",
-        "./simpy",
-        "./stable-baselines3",
-        "./statistical-analysis",
-        "./statistical-power",
-        "./statsmodels",
-        "./sympy",
-        "./timesfm-forecasting",
-        "./transformers",
-        "./umap-learn",
-        "./vaex",
-        "./what-if-oracle",
-        "./zarr-python"
-      ],
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "license": "MIT (each skill keeps its own license)",
-      "author": {
-        "name": "K-Dense AI"
-      }
-    },
-    {
-      "name": "arsenal-research",
-      "description": "Research & web: Exa, Parallel, research lookup, public databases, US fiscal data, Open Notebook (K-Dense).",
-      "source": {
-        "source": "git-subdir",
-        "url": "K-Dense-AI/scientific-agent-skills",
-        "path": "skills"
-      },
-      "strict": false,
-      "skills": [
-        "./database-lookup",
-        "./exa-search",
-        "./open-notebook",
-        "./parallel-web",
-        "./research-lookup",
-        "./usfiscaldata"
-      ],
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "license": "MIT (each skill keeps its own license)",
-      "author": {
-        "name": "K-Dense AI"
-      }
-    },
-    {
-      "name": "arsenal-documents",
-      "description": "Documents & files: markitdown, liteparse, PPTX research posters (K-Dense). PDF/Word/Excel/PowerPoint come from anthropics/skills.",
-      "source": {
-        "source": "git-subdir",
-        "url": "K-Dense-AI/scientific-agent-skills",
-        "path": "skills"
-      },
-      "strict": false,
-      "skills": [
-        "./markitdown",
-        "./liteparse",
-        "./pptx-posters"
-      ],
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "license": "MIT (each skill keeps its own license)",
-      "author": {
-        "name": "K-Dense AI"
-      }
-    },
-    {
-      "name": "arsenal-visual-business",
-      "description": "Visual & business: AI images, infographics, market research reports, autoskill (K-Dense).",
-      "source": {
-        "source": "git-subdir",
-        "url": "K-Dense-AI/scientific-agent-skills",
-        "path": "skills"
-      },
-      "strict": false,
-      "skills": [
-        "./generate-image",
-        "./infographics",
-        "./market-research-reports",
-        "./autoskill"
-      ],
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "license": "MIT (each skill keeps its own license)",
-      "author": {
-        "name": "K-Dense AI"
-      }
-    },
-    {
-      "name": "arsenal-finance",
-      "description": "Financial statements analysis, financial models (DCF, Monte Carlo) and brand guidelines, from Anthropic's Claude Cookbooks.",
-      "source": {
-        "source": "git-subdir",
-        "url": "anthropics/claude-cookbooks",
-        "path": "skills/custom_skills"
-      },
-      "strict": false,
-      "skills": [
-        "./analyzing-financial-statements",
-        "./creating-financial-models",
-        "./applying-brand-guidelines"
-      ],
-      "homepage": "https://github.com/anthropics/claude-cookbooks",
-      "license": "MIT",
-      "author": {
-        "name": "Anthropic"
       }
     },
     {
@@ -426,7 +312,8 @@
       "description": "Founder: 11 skills that test a business before launch: board, competitors, 100-buyer consumer panel, pricing, offer, CFO, marketing, brand, ops, launch, business plan.",
       "source": {
         "source": "github",
-        "repo": "Jakeschincariol/founder-skill"
+        "repo": "Jakeschincariol/founder-skill",
+        "sha": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d"
       },
       "homepage": "https://github.com/Jakeschincariol/founder-skill",
       "license": "MIT",
@@ -442,6 +329,41 @@
       "author": {
         "name": "Sahil Bagaria"
       }
+    },
+    {
+      "name": "arsenal-hyperframes",
+      "description": "HeyGen HyperFrames: write HTML, render video. Compositions, animation, captions, voiceovers and website capture.",
+      "source": {
+        "source": "git-subdir",
+        "url": "heygen-com/hyperframes",
+        "path": "skills",
+        "sha": "819841df8f7d46e5f32bf5f3d31d8e62652905a4"
+      },
+      "strict": false,
+      "skills": [
+        "./figma",
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./remotion-to-hyperframes",
+        "./reverse-any-video",
+        "./slideshow",
+        "./style-sampling"
+      ],
+      "homepage": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "HeyGen"
+      }
     }
-  ]
+  ],
+  "renames": {
+    "arsenal-data-science": null,
+    "arsenal-research": null,
+    "arsenal-documents": null,
+    "arsenal-visual-business": null,
+    "arsenal-finance": null
+  },
+  "forceRemoveDeletedPlugins": true
 }
