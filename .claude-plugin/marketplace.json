@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "1c36de1ee1e91239490ce14fe6f938d16dbd899f"
+        "sha": "34db7fa2473e1a5584b733b066e6e01972c12a36"
       },
       "strict": false,
       "skills": [
@@ -35,6 +35,7 @@
         "./design-shotgun",
         "./design-taste",
         "./deslop-shared-libs",
+        "./devex-review",
         "./diagram",
         "./digital-twin",
         "./document-generate",
@@ -60,6 +61,7 @@
         "./pair-agent",
         "./plan-ceo-review",
         "./plan-design-review",
+        "./plan-devex-review",
         "./plan-eng-review",
         "./plan-tune",
         "./port",
@@ -156,7 +158,7 @@
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
         "path": "plugin/skills",
-        "sha": "f4c7fa8ef78f10a45a6941b8fde4f6a981f69748"
+        "sha": "d265bfb795e6a054629e40f5c22eab2e55a9a757"
       },
       "strict": false,
       "skills": [
@@ -247,7 +249,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "95d38e65a7bfc93b332e06b19b7df79afa14304c"
+        "sha": "01a96bde58ccc9907b280c2c043110f9c979e627"
       },
       "strict": false,
       "skills": [
@@ -334,7 +336,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "1ae411802f2033a7c9f6b155e1fd1a0983cb4df6"
+        "sha": "59a5df5968d3c7e91f8a7df9f14c2500d0c26501"
       },
       "strict": false,
       "skills": [
