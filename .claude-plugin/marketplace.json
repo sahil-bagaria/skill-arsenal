@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "9bceba9f04e897dfdb61251ef4aa19e97024be86"
+        "sha": "e7155a0488fedd97bf120823e31efbdd48e42612"
       },
       "strict": false,
       "skills": [
@@ -158,7 +158,7 @@
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
         "path": "plugin/skills",
-        "sha": "61f1f15183ef183e96ba61bc81986a3ab921ef31"
+        "sha": "e6988ac26c9493f458ab5c580969f952e5b3070b"
       },
       "strict": false,
       "skills": [
@@ -250,7 +250,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "e524850681bc6fa469031a3a415fca703c851cb2"
+        "sha": "21bf25c331b4bf53229404cc59e594d4954bfe8f"
       },
       "strict": false,
       "skills": [
@@ -337,7 +337,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "4c10b4f2f6164b0ce4479a77955aabc3bd1d20bd"
+        "sha": "0ca346347e0666e826950b56a068318927fef2b7"
       },
       "strict": false,
       "skills": [
