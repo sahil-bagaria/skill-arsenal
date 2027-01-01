@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "1be97c98de919650ec97e69bfb7a4e0b6ff06272"
+        "sha": "463445f9aaa5d4779911790e3e5fbe747966e26b"
       },
       "strict": false,
       "skills": [
@@ -46,6 +46,7 @@
         "./guard",
         "./health",
         "./ios-clean",
+        "./ios-design-guidelines",
         "./ios-design-review",
         "./ios-fix",
         "./ios-qa",
@@ -158,7 +159,7 @@
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
         "path": "plugin/skills",
-        "sha": "dc9065afb3777aa35d4bf7e2f59b8929ee1472b6"
+        "sha": "e7d611964d4b75a96d1e9e9722c2dbeca2612638"
       },
       "strict": false,
       "skills": [
@@ -250,7 +251,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "914284a9e350c65901e4188a3ae0289f63f77ae1"
+        "sha": "419c7fb8efba20c0c7a07925dd5f8e9590ce70a7"
       },
       "strict": false,
       "skills": [
@@ -337,7 +338,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "999e128b2f5bfad661abbc31109bba43262f1fc9"
+        "sha": "010bcf21d60a6ec30d92c62e7f8438060615e582"
       },
       "strict": false,
       "skills": [
