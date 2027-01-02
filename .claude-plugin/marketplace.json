@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "2ba27bf7ca1f8080967450e82dbaea8662d4f2ca"
+        "sha": "cbf691a09822767296ce766dc6eaac480fcf7508"
       },
       "strict": false,
       "skills": [
@@ -66,6 +66,7 @@
         "./plan-eng-review",
         "./plan-tune",
         "./port",
+        "./product-funnel",
         "./retro",
         "./review",
         "./runaway-stopper",
@@ -95,7 +96,7 @@
         "source": "git-subdir",
         "url": "nextlevelbuilder/ui-ux-pro-max-skill",
         "path": ".claude/skills",
-        "sha": "5e1febc244421e894ae354f2e8876978fda73977"
+        "sha": "57b7b61865336b1dfa481106d7e42627b6aa4a77"
       },
       "strict": false,
       "skills": [
@@ -159,7 +160,7 @@
         "source": "git-subdir",
         "url": "thedotmack/claude-mem",
         "path": "plugin/skills",
-        "sha": "790093ff8449a213253d6579cb4063cf0d5ddfbf"
+        "sha": "e5e81e356bc9fba99fa844c8318ecba01bd3e79e"
       },
       "strict": false,
       "skills": [
@@ -251,7 +252,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "d20321207db98d4bbec314bc3dbe6e5a93b2fe50"
+        "sha": "1ac4a657a9aad7192f3d871b2a8b442754a6bb8f"
       },
       "strict": false,
       "skills": [
@@ -338,7 +339,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "d4f52d7c965bf3d2498e54a67f3e7c8ed4763a6e"
+        "sha": "2e408bd87656bd84cf75cf13dd5453ad78f7096a"
       },
       "strict": false,
       "skills": [
