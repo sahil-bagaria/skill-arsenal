@@ -11,7 +11,7 @@
       "source": {
         "source": "github",
         "repo": "garrytan/gstack",
-        "sha": "cbf691a09822767296ce766dc6eaac480fcf7508"
+        "sha": "7b999e9e2d706ab6613f4ea55bef3ec662cc58a7"
       },
       "strict": false,
       "skills": [
@@ -96,7 +96,7 @@
         "source": "git-subdir",
         "url": "nextlevelbuilder/ui-ux-pro-max-skill",
         "path": ".claude/skills",
-        "sha": "57b7b61865336b1dfa481106d7e42627b6aa4a77"
+        "sha": "06e6878af77ac4043691a4eefed5063b56679892"
       },
       "strict": false,
       "skills": [
@@ -252,7 +252,7 @@
         "source": "git-subdir",
         "url": "cheaper-inference/OmniRoute",
         "path": "skills",
-        "sha": "1ac4a657a9aad7192f3d871b2a8b442754a6bb8f"
+        "sha": "fad9261e20d1a79e4db01241c2182219adca4061"
       },
       "strict": false,
       "skills": [
@@ -339,7 +339,7 @@
         "source": "git-subdir",
         "url": "heygen-com/hyperframes",
         "path": "skills",
-        "sha": "2e408bd87656bd84cf75cf13dd5453ad78f7096a"
+        "sha": "a0f3a35663de7afc531ef02bd33b7fb641a4cf95"
       },
       "strict": false,
       "skills": [
